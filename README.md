@@ -1,2 +1,2 @@
 # DirSort
-A python program which sorts your messy folders on the basis of extension
+A python program which sorts your messy folders into groups
