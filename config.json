@@ -1,0 +1,76 @@
+{
+    "delay": 60,
+    "commands": {
+        "Executables": [
+            "executable",
+            ".exe",
+            ".AppImage"
+        ],
+        "Images": [
+            ".png",
+            ".jpg",
+            ".jpeg",
+            ".webp",
+            ".svg"
+        ],
+        "Archives": [
+            ".zip",
+            ".rar",
+            ".tar",
+            ".mcaddon"
+        ],
+        "JARs": [
+            ".jar"
+        ],
+        "Audio": [
+            ".mp3"
+        ],
+        "ISOs": [
+            ".iso"
+        ],
+        "Videos": [
+            ".mp4",
+            ".mkv"
+        ],
+        "PDFs": [
+            ".pdf"
+        ],
+        "Models": [
+            ".stl",
+            ".step",
+            ".iges",
+            ".dxf"
+        ],
+        "Scripts": [
+            ".json",
+            ".js",
+            ".html",
+            ".css",
+            ".java",
+            ".py",
+            ".cpp",
+            ".sh"
+        ],
+        "Docs": [
+            ".docx",
+            ".pptx",
+            ".csv",
+            ".xlsx",
+            ".txt"
+        ],
+        "Keys": [
+            "pgp",
+            ".asc",
+            ".pub"
+        ],
+        "Blank": [
+            "blank"
+        ],
+        "Misc": [
+            ""
+        ]
+    },
+    "folders": [
+        "~/Downloads"
+    ]
+}
