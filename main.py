@@ -2,6 +2,87 @@ import subprocess, json, time
 
 
 def main():
+    try:
+        open('config.json', 'r')
+    except:
+        data={
+    "delay": 60,
+    "commands": {
+        "Executables": [
+            "executable",
+            ".exe",
+            ".AppImage"
+        ],
+        "Images": [
+            ".png",
+            ".jpg",
+            ".jpeg",
+            ".webp",
+            ".svg"
+        ],
+        "Archives": [
+            ".zip",
+            ".rar",
+            ".tar",
+            ".mcaddon"
+        ],
+        "JARs": [
+            ".jar"
+        ],
+        "Audio": [
+            ".mp3"
+        ],
+        "ISOs": [
+            ".iso"
+        ],
+        "Videos": [
+            ".mp4",
+            ".mkv"
+        ],
+        "PDFs": [
+            ".pdf"
+        ],
+        "Models": [
+            ".stl",
+            ".step",
+            ".iges",
+            ".dxf"
+        ],
+        "Scripts": [
+            ".json",
+            ".js",
+            ".html",
+            ".css",
+            ".java",
+            ".py",
+            ".cpp",
+            ".sh"
+        ],
+        "Docs": [
+            ".docx",
+            ".pptx",
+            ".csv",
+            ".xlsx",
+            ".txt"
+        ],
+        "Keys": [
+            "pgp",
+            ".asc",
+            ".pub"
+        ],
+        "Blank": [
+            "blank"
+        ],
+        "Misc": [
+            ""
+        ]
+    },
+    "folders": [
+        "~/Downloads"
+    ]
+}
+        with open('config.json', 'w') as f:
+            json.dump(data, f, indent=4)
     while True:
         with open("config.json", "r") as f:
             read = f.read()
@@ -49,6 +130,7 @@ def main():
 
             for j in names:
                 subprocess.run(f"cd {i} && mv '{j}' '{'Folders/'+j}'", shell=True)
+        time.sleep(config["delay"])
 
 
 if __name__ == "__main__":
